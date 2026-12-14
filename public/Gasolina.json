@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T09:00:02.047532Z",
+    "generated_at": "2026-12-14T21:00:01.560261Z",
     "data_period": {
       "first_refuel": "2010-05-20",
-      "last_refuel": "2026-11-23",
-      "total_days": 6031
+      "last_refuel": "2026-12-14",
+      "total_days": 6052
     }
   },
   "global_statistics": {
     "all_vehicles": {
-      "total_km": 472285.0,
-      "total_litres": 35544.1,
-      "total_cost": 49953.13,
-      "total_refuels": 641,
+      "total_km": 472803.0,
+      "total_litres": 35588.3,
+      "total_cost": 50018.54,
+      "total_refuels": 642,
       "average_consumption_l_per_100km": 7.51,
       "monthly_averages": {
-        "average_speed_km_per_h": 56.64
+        "average_speed_km_per_h": 56.43
       }
     }
   },
@@ -2120,13 +2120,13 @@
       "has_temporal_data": true,
       "number_of_periods": 1,
       "total_statistics": {
-        "total_km": 16110.0,
-        "total_litres": 1128.2,
-        "total_cost": 1837.23,
+        "total_km": 16628.0,
+        "total_litres": 1172.4,
+        "total_cost": 1902.64,
         "first_refuel_date": "2025-02-07",
-        "last_refuel_date": "2026-11-09",
-        "average_consumption_l_per_100km": 6.72,
-        "total_refuels": 27,
+        "last_refuel_date": "2026-12-14",
+        "average_consumption_l_per_100km": 6.78,
+        "total_refuels": 28,
         "yearly_history": [
           {
             "year": 2025,
@@ -2140,13 +2140,13 @@
           },
           {
             "year": 2026,
-            "total_km": 9276.0,
-            "total_litres": 629.7,
-            "total_cost": 1042.53,
-            "average_consumption_l_per_100km": 6.79,
-            "number_of_refuels": 16,
-            "average_speed": 37.15,
-            "coste_por_100km_eur": 11.24
+            "total_km": 9794.0,
+            "total_litres": 673.9,
+            "total_cost": 1107.94,
+            "average_consumption_l_per_100km": 6.88,
+            "number_of_refuels": 17,
+            "average_speed": 35.79,
+            "coste_por_100km_eur": 11.31
           }
         ],
         "monthly_history": [
@@ -2241,17 +2241,17 @@
           {
             "month_id": 12,
             "month_name": "Diciembre",
-            "average_km": 627.0,
-            "average_consumption": 7.27,
+            "average_km": 572.5,
+            "average_consumption": 7.84,
             "average_refuels": 1,
-            "average_speed": 22.66
+            "average_speed": 22.16
           }
         ],
         "consumption_by_speed_range": [
           {
             "range_label": "15-35 km/h",
-            "average_consumption": 7.57,
-            "number_of_refuels": 12
+            "average_consumption": 7.64,
+            "number_of_refuels": 13
           },
           {
             "range_label": "36-55 km/h",
@@ -2276,30 +2276,41 @@
         ],
         "recent_refuels_comparison": {
           "last_refuel": {
-            "date": "2026-11-09",
-            "consumption": 8.19,
-            "speed": 19.76,
-            "distance_km": 466.0
+            "date": "2026-12-14",
+            "consumption": 8.54,
+            "speed": 21.58,
+            "distance_km": 518.0
           },
           "last_3_refuels_average": {
             "refuels_count": 3,
-            "consumption": 6.52,
-            "speed": 39.52,
-            "distance_km": 615.7
+            "consumption": 6.41,
+            "speed": 39.88,
+            "distance_km": 581.3
           },
           "historical_month_average": {
-            "month_id": 11,
-            "month_name": "Noviembre",
-            "refuels_count": 1,
-            "consumption": 8.19,
-            "speed": 19.76,
-            "distance_km": 466.0
+            "month_id": 12,
+            "month_name": "Diciembre",
+            "refuels_count": 2,
+            "consumption": 7.84,
+            "speed": 22.16,
+            "distance_km": 572.5
           }
         },
         "monthly_averages": {
-          "average_km_per_month": 766.2
+          "average_km_per_month": 749.9
         },
         "ultimos_12_meses": [
+          {
+            "mes": 12,
+            "anio": 2026,
+            "mes_nombre": "Diciembre",
+            "consumo_medio_l_per_100km": 8.54,
+            "velocidad_media_km_per_h": 21.58,
+            "km": 518.0,
+            "litros": 44.2,
+            "horas": 24.0,
+            "numero_repostajes": 1
+          },
           {
             "mes": 11,
             "anio": 2026,
@@ -2398,17 +2409,6 @@
             "litros": 166.6,
             "horas": 43.53,
             "numero_repostajes": 4
-          },
-          {
-            "mes": 12,
-            "anio": 2025,
-            "mes_nombre": "Diciembre",
-            "consumo_medio_l_per_100km": 7.27,
-            "velocidad_media_km_per_h": 22.66,
-            "km": 627.0,
-            "litros": 45.6,
-            "horas": 27.67,
-            "numero_repostajes": 1
           }
         ],
         "coste_por_100km_por_ano": [
@@ -2421,13 +2421,13 @@
           },
           {
             "anio": 2026,
-            "coste_por_100km_eur": 11.24,
-            "km_totales": 9276.0,
-            "coste_total": 1042.53,
-            "numero_repostajes": 16
+            "coste_por_100km_eur": 11.31,
+            "km_totales": 9794.0,
+            "coste_total": 1107.94,
+            "numero_repostajes": 17
           }
         ],
-        "lifetime_average_speed_km_per_h": 35.38
+        "lifetime_average_speed_km_per_h": 34.69
       }
     }
   ]
